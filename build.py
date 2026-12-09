@@ -217,7 +217,7 @@ STEPS = [
     ("enrich", "01", "Name", "Enrich", "Names every card payment.", "The foundation for each product"),
     ("analytics", "02", "See", "Analytics", "Shows where your customers spend.", "For your card and data teams"),
     ("in-app", "03", "Show", "PFM", "AI-powered Expenses and Cashflow for your app.", "For your customers"),
-    ("pulse", "04", "Earn", "Pulse", "Lune AI targets merchant-funded cashback to each customer.", "For your card revenue"),
+    ("pulse", "04", "Earn", "Pulse", "Lune targets merchant-funded cashback to each customer.", "For your card revenue"),
     ("ai", "05", "Ask", "AI assistant", "Answers customers' money questions in your app.", "For your customers"),
 ]
 
@@ -266,7 +266,7 @@ CHAPTERS = "\n".join([
             "<b>Expenses</b> and <b>Cashflow</b> are two separate SDK modules.",
             [("expenses.html", "Expenses"), ("cashflow.html", "Cashflow")], phones_demo("both"), "sec--white"),
     chapter(3, "Customers earn with your card. Merchants pay for the rewards.",
-            "Lune AI targets the best offer to each customer. Your bank approves every offer.",
+            "Lune targets the best offer to each customer. Your bank approves every offer.",
             [("Your card", "Customers earn only with your card"), ("No rewards budget", "Merchants fund each reward"), ("Your control", "Your bank approves each offer")],
             "<b>Pulse</b> is a separate product. It includes the Pulse SDK for your app.",
             [("pulse.html", "Pulse")], PULSE_DEMO, "chapter--peak"),
