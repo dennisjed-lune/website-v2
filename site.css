@@ -1112,3 +1112,7 @@ html:not(.js) .grow-y { height: var(--h, 100%) !important; }
 
 /* Skip link keeps white text on hover (the global link hover colour is for light backgrounds). */
 .skip:hover, .skip:focus { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---- Products menu: Pulse stands out (the revenue product) ---- */
+.nav-drop__panel a[href$="pulse.html"] { background: #EAF7EF; color: var(--lune-teal); font-weight: 600; margin: 4px 0; border-radius: 8px; }
+.nav-drop__panel a[href$="pulse.html"]:hover { background: #DDF2E5; }
