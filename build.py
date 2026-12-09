@@ -283,9 +283,9 @@ PROOF = '''
 
 PROBLEM = '''
 <div class="points">
-<div><h3>Customers cannot read their statements</h3></div>
-<div><h3>Your teams cannot see where they spend</h3></div>
-<div><h3>Offers cannot reach the right customers</h3></div>
+<div><h3>Customers cannot read their card statements</h3></div>
+<div><h3>Your bank cannot see where customers spend</h3></div>
+<div><h3>Merchants cannot reach the right customers</h3></div>
 </div>'''
 
 AI = f"""<section class="sec sec--white" id="ai"><div class="wrap chapter__grid">
