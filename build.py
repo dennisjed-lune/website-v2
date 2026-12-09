@@ -250,12 +250,12 @@ def chapter(i, h2, lead, kv, buy, links, fig, cls=""):
 
 
 CHAPTERS = "\n".join([
-    chapter(0, "Each card description gets a merchant name.",
+    chapter(0, "Your customers see the merchant behind every payment.",
             "Your customers see Level Shoes, not “POS PUR 448812 LVL SHS”.",
             [("Merchant and logo", "The name your customer knows"), ("Category", "19 categories with subcategories"), ("Real time", "As each payment happens")],
             "<b>Enrich</b> is the foundation. It includes LuneHub, the portal for your teams.",
             [("enrich.html", "Enrich")], ENRICH_DEMO, "sec--white"),
-    chapter(1, "Your teams see where your customers spend.",
+    chapter(1, "Your bank sees where customers spend.",
             "Spend by brand, category and customer, in LuneHub.",
             [("Transactions", "Each payment with its merchant"), ("Brand explorer", "Spend and customers for each brand"), ("Category explorer", "All 19 Lune categories")],
             "<b>Analytics</b> runs in LuneHub. Buy it with Enrich or as a separate product.",
@@ -342,11 +342,11 @@ ENRICH = f"""{hero("Enrich", 'Every card payment, named: <span class="serif">mer
 {card("", "Recurring transactions", "Lune finds transactions that repeat. Examples are payments such as subscriptions and income such as a salary.")}
 </div>''')}
 
-{sec(feature("Overview", "See your card base and enriched volume at a glance.", "The first screen in LuneHub.",
+{sec(feature("Overview", "Your bank sees its card base and enriched volume at a glance.", "The first screen in LuneHub.",
  [("Cardholders with transactions", "for the period you select."), ("Enriched transactions", "against the volume in your plan."), ("Transactions by date", "day by day, for the last month.")],
  shot("lunehub-overview.jpg", "LuneHub · Overview", "", "LuneHub overview with cardholders with transactions, enriched transactions against the plan, and transactions by date")), "")}
 
-{sec(feature("In LuneHub", "Your team sees each enriched transaction.", "LuneHub is the Lune portal for bank teams. It lists each transaction with its raw description and its enriched result.",
+{sec(feature("In LuneHub", "Your bank sees each enriched transaction.", "LuneHub is the Lune portal for bank teams. It lists each transaction with its raw description and its enriched result.",
  [("Search", "by raw description or transaction ID."), ("Compare", "the raw description with the brand and category."), ("Flag", "a result that looks wrong.")],
  shot("lunehub-transactions-list.jpg", "LuneHub · Transactions", "", "LuneHub transactions list with raw description, brand, category, date and amount")), "sec--white")}
 
@@ -398,7 +398,7 @@ CATEGORY_MORE = f'''
 ])
 
 
-ANALYTICS = f"""{hero("Analytics", 'See where your customers spend, <span class="serif">by merchant and category.</span>',
+ANALYTICS = f"""{hero("Analytics", 'Your bank sees where customers spend, <span class="serif">by merchant and category.</span>',
  "Your teams get the answer without a data request.", BTN_TALK, ANALYTICS_DEMO)}
 
 {sec(feature("Spend dashboard", "One view of customers, transactions and spend.", "Totals and the split, for any period, currency and country.",
@@ -409,7 +409,7 @@ ANALYTICS = f"""{hero("Analytics", 'See where your customers spend, <span class=
  [("Brand and category", "for each enriched merchant."), ("Total spend and transactions", "for the period you select."), ("Customers", "who paid that brand with your cards."), ("Spend per customer", "to compare brands of different size.")],
  shot("lunehub-analytics-brands.jpg", "LuneHub · Analytics · Brands", "The Brand explorer in LuneHub. " + TEST, "LuneHub brand explorer with spend, transactions, customers and spend per customer for each brand")) )}
 
-{sec(feature("Category explorer", "See spend for each category.", "All 19 Lune categories, with their totals.",
+{sec(feature("Category explorer", "Your bank sees spend for each category.", "All 19 Lune categories, with their totals.",
  [("Total spend and transactions", "for each category."), ("Customers", "who spend in each category."), ("The number of subcategories", "below each category.")],
  shot("lunehub-analytics-categories.jpg", "LuneHub · Analytics · Categories", "The Category explorer in LuneHub, with the first eight of 19 categories. " + TEST, "LuneHub category explorer with spend, transactions, customers and subcategories")) , "sec--white")}
 
@@ -431,7 +431,7 @@ IN_APP = f'''<div class="cols">
 EXPENSES = f"""{hero("Expenses", 'Show customers where <span class="serif">their money goes.</span>',
  "Expenses adds ready spending screens to your iOS and Android app. Customers see spend by category and merchant, and ask an AI assistant about it.", BTN_TALK + BTN_SDK, phones_demo("exp"))}
 
-{sec(head("Expenses screens", "Payments show real merchant names and categories.") + f'''
+{sec(head("Expenses screens", "Your customers see real merchant names and categories.") + f'''
 <div class="phones">
 {phone("exp-home.png", "This month", "Spending day by day, against last month.")}
 {phone("exp-all.png", "Every transaction", "Search by merchant, category or amount.")}
@@ -642,7 +642,7 @@ CONTACT = f"""{hero("Contact sales", 'Talk to our sales team about <span class="
 AI_PAGE = f"""{hero("AI assistant", 'Customers ask about their money. <span class="serif">The assistant answers.</span>',
  "A conversational assistant runs inside Expenses and Cashflow in your app. It answers from the customer's enriched transactions and shows Pulse offers that match their spend.", BTN_TALK + BTN_SDK, AI_DEMO)}
 
-{sec(head("What customers ask", "Each question gets an answer from real payments.", "Four example questions.") + f'''
+{sec(head("What customers ask", "Your customers get answers from their own payments.", "Four example questions.") + f'''
 <div class="snips">{SNIPS}</div>''', "sec--white")}
 
 {sec(head("For your bank", "Your bank stays in control.") + f'''
