@@ -137,11 +137,6 @@ a.more:active, .site-nav a:active, .site-foot a:active, .case:active, .rail a:ac
 .decoder__raw code { font-family: var(--font-mono); font-size: clamp(14px, 1.5vw, 20px); color: #D4E2DE; overflow-wrap: anywhere; line-height: 1.4; min-height: 2.8em; }
 .decoder__raw code::after { content: "▍"; color: var(--lune-mint); animation: blink .9s infinite; margin-left: 2px; }
 .decoder__amt { font-size: 14px; color: #9DB5AF; font-variant-numeric: tabular-nums; }
-.decoder__node { align-self: center; width: clamp(44px, 5vw, 66px); aspect-ratio: 1; border-radius: 50%; background: var(--lune-teal); display: grid; place-items: center; position: relative; }
-.decoder__node i { width: 52%; aspect-ratio: 1; border-radius: 50%; background: #0A4A40; box-shadow: inset -6px 0 0 var(--lune-mint); }
-.decoder__node::before, .decoder__node::after { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 1.5px solid var(--lune-mint); opacity: 0; }
-.dv.s1 .decoder__node::before { animation: ring 1s ease-out; }
-.dv.s1 .decoder__node::after { animation: ring 1s ease-out .25s; }
 .decoder__out { background: rgba(16,163,127,0.08); border: 1px solid rgba(16,163,127,0.3); transition: background .4s, border-color .4s; }
 .dv.s2 .decoder__out { background: rgba(16,163,127,0.18); border-color: rgba(16,163,127,0.65); }
 .decoder__who { display: flex; gap: 16px; align-items: center; opacity: 0; transform: translateY(10px); transition: opacity .45s, transform .45s var(--ease); }
@@ -1114,3 +1109,6 @@ html:not(.js) .grow-y { height: var(--h, 100%) !important; }
 .jr:not(.s1) .jr__steps li:nth-child(1), .jr.s1:not(.s2) .jr__steps li:nth-child(2), .jr.s2:not(.s3) .jr__steps li:nth-child(3), .jr.s3 .jr__steps li:nth-child(4) { color: var(--lune-teal); background: #EAF7EF; }
 @media (max-width: 700px) { .jr { grid-template-columns: minmax(0, 260px); } .jr__steps { grid-template-columns: 1fr 1fr; } .jr__steps li { font-size: 17px; padding: 10px 12px; } }
 .jr .dev__scr > img.jr__status { opacity: 1; z-index: 6; transform: none; translate: none; animation: none; transition: none; inset: 0 0 auto 0; height: auto; object-fit: initial; }
+
+/* Skip link keeps white text on hover (the global link hover colour is for light backgrounds). */
+.skip:hover, .skip:focus { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
